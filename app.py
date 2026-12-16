@@ -15,7 +15,8 @@ from utils import (
 USERS = {
     "admin": "admin9876",      # password: "admin12345"
     "ramana": "ramana61",       # password: "ramana61"
-    "ravi": "ravi",       # password: "ramana61"
+    "ravi": "ravi",       # password: "ravi"
+    "vimal": "vimal"        # password: "vimal"
 }
 
 # ---------------- LOGIN FUNCTIONS ----------------
